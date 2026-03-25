@@ -1,0 +1,2 @@
+patchedDependencies:
+  vite-plugin-magical-svg: patches/vite-plugin-magical-svg.patch

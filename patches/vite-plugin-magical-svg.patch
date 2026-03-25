@@ -1,0 +1,16 @@
+diff --git a/dist/index.js b/dist/index.js
+index c47b43442aa5ebb34e825868b5dea7388b052a52..0b30aa869b304893b729333bebb94823eba0e630 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -384,7 +384,10 @@ export function magicalSvgPlugin(config = {}) {
+                                             minify: false,
+                                             remove: false,
+                                         },
+-                                        convertPathData: false
++                                        convertPathData: false,
++                                        inlineStyles: {
++                                            onlyMatchedOnce: false,
++                                        }
+                                     },
+                                 },
+                             },
